@@ -21,6 +21,11 @@ async function main() {
 
     const resp = await clobClient.getOpenOrders();
     console.log(resp);
+
+    // Filtered
+    const yesTokenID = "16678291189211314787145083999015737376658799626183230671758641503291735614088";
+    const filteredByMarket = await clobClient.getOpenOrders(yesTokenID);
+    console.log(filteredByMarket);
     console.log(`Done!`);
 }
 
