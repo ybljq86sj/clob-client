@@ -25,8 +25,8 @@ async function main() {
         price: 0.5,
         side: Side.BUY,
         size: 100,
-        feeRateBps: 100,
-        nonce: 1,
+        feeRateBps: 0,
+        nonce: 0,
     });
     console.log("Created Order", order);
 
