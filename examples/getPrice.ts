@@ -19,9 +19,9 @@ async function main() {
     const clobClient = new ClobClient(host, chainId, wallet, creds);
 
     const YES_TOKEN_ID =
-        "16678291189211314787145083999015737376658799626183230671758641503291735614088";
-    const NO_TOKEN_ID =
         "1343197538147866997676250008839231694243646439454152539053893078719042421992";
+    const NO_TOKEN_ID =
+        "16678291189211314787145083999015737376658799626183230671758641503291735614088";
 
     clobClient.getPrice(YES_TOKEN_ID, "buy").then((price: any) => console.log("YES", "BUY", price));
     clobClient
