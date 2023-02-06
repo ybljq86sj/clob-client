@@ -20,7 +20,7 @@ async function main() {
 
     // Send it to the server
     const resp = await clobClient.cancelOrder({
-        orderID: "0xc836ee742bff164decc24de989dd1d38fa3b20b816cffd978556689660c9416b", // Order ID
+        orderID: "0x920cb5fc73e8cce1d8ee00c90beca3d7cc4195adc82a8c94ea96134eaefefe39", // Order ID
     });
     console.log(resp);
     console.log(`Done!`);
