@@ -23,10 +23,11 @@ async function main() {
     const order = await clobClient.createOrder({
         tokenID: YES,
         price: 0.5,
-        side: Side.BUY,
+        side: Side.SELL,
         size: 100,
         feeRateBps: 0,
         nonce: 0,
+        expiration: 0,
     });
     console.log("Created Order", order);
 
