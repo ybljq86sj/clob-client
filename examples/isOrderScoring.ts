@@ -19,7 +19,7 @@ async function main() {
     const clobClient = new ClobClient(host, chainId, wallet, creds);
 
     const scoring = await clobClient.isOrderScoring({
-        orderId: "0x35f3a31501f3b299e6a2862693062dfc415681fe301572ff6c7d717c0ceb53b6",
+        orderId: "0x69509d1a8b98ce5c87c2c84beb9355d9ab9f7b2c29dc7346fd4fca64b5e8584d",
     });
     console.log(scoring);
 }
